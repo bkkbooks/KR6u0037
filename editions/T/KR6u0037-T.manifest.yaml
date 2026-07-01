@@ -1,0 +1,178 @@
+canonical_identifier: bkk:krp/KR6u0037/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0037/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法句經
+  identifiers:
+    krp: KR6u0037
+    cbeta: T85n2901
+    cbeta_old_id: T85n2901
+    authorityid: CA0004914
+    json_key: T2901
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2901.xml
+    old_id: T85n2901
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0037_000-T.yaml, hash: 'sha256:24bbae4a31e624cf0b2d5bb87f51aef2c90b86ee8f4491efc1311199eb695bb4'}
+  - {seq: 1, filename: KR6u0037_001-T.yaml, hash: 'sha256:6aa3e948fa2e1266e5336dd62441f414b1d61cb80a5bf0961f6d9727971cb4b1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0037_000-T.markers.yaml, hash: 'sha256:347a1c488d4076d537a790ffd6d94eaf79dc9078eac4fd8f0b39f92e85c23014'}
+  - {seq: 1, role: markers, filename: assets/KR6u0037_001-T.markers.yaml, hash: 'sha256:1b06d1a4d3fdf8426d53ce34bfb2a72918fe16168339120f10026832d2ad018b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4587
+  label: 佛說法句經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1 諸菩薩融心覺序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-2
+    span:
+    - body
+    - 186
+    - 186
+  label: 2 不壞諸法菩薩說宿緣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-3
+    span:
+    - body
+    - 500
+    - 500
+  label: 3 觀聲性空證實際品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-4
+    span:
+    - body
+    - 650
+    - 650
+  label: 4 觀三處空得菩提品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-5
+    span:
+    - body
+    - 1812
+    - 1812
+  label: 5 親近真善知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-6
+    span:
+    - body
+    - 1936
+    - 1936
+  label: 6 二十一種譬喻善知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-7
+    span:
+    - body
+    - 2310
+    - 2310
+  label: 7 寶明聽眾等悲不自勝品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-8
+    span:
+    - body
+    - 2485
+    - 2485
+  label: 8 普光莊嚴菩薩等證信品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-9
+    span:
+    - body
+    - 3097
+    - 3097
+  label: 9 煩惱即菩提品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-10
+    span:
+    - body
+    - 3472
+    - 3472
+  label: 10 求善知識不借內外壽命嫌疑品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-11
+    span:
+    - body
+    - 3567
+    - 3567
+  label: 11 普光問如來慈偈答品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-12
+    span:
+    - body
+    - 4151
+    - 4151
+  label: 12 授記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-13
+    span:
+    - body
+    - 4270
+    - 4270
+  label: 13 傳持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6u0037_T_001-mulu-14
+    span:
+    - body
+    - 4494
+    - 4494
+  label: 14 護經如眼寧喪身命不急品
+  type: mulu
+  level: 1
+hash: sha256:e576dc12c45e5b03f8ce386ee9684427ec23d7ba5097f0978280d87a66c99d72
