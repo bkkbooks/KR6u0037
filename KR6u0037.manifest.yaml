@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0037_000.yaml, hash: 'sha256:24bbae4a31e624cf0b2d5bb87f51aef2c90b86ee8f4491efc1311199eb695bb4'}
-  - {seq: 1, filename: KR6u0037_001.yaml, hash: 'sha256:c5f221976193f1e223179ad02d1493ef8e8f1992ecb9db8154df2d5da6ed245b'}
+  - {seq: 1, filename: KR6u0037_001.yaml, hash: 'sha256:6aa3e948fa2e1266e5336dd62441f414b1d61cb80a5bf0961f6d9727971cb4b1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0037_001.markers.yaml, hash: 'sha256:7d18ab5d726ad99e54eb255dc7945ee8b33a43b2354d18bb0e62e9ff8331443f'}
+  - {seq: 0, role: markers, filename: assets/KR6u0037_000.markers.yaml, hash: 'sha256:8719f3cd5d72d856a811ea88514f9087a0c049d1e53e5db3c88b3883a645aff6'}
+  - {seq: 1, role: markers, filename: assets/KR6u0037_001.markers.yaml, hash: 'sha256:b3a242383e36f8ea953c08726b06a65ad330303c32d612f90274498193e684da'}
 table_of_contents:
 - ref:
     seq: 1
@@ -179,7 +180,4 @@ table_of_contents:
   label: 14 護經如眼寧喪身命不急品
   type: mulu
   level: 1
-hash: sha256:1a9fd5f7473fb03fa941c7366906a329560e0664723a32115e9641c4ac37ed4a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:49a408b2254c14770520bb1462cb71a41239366b527f17bb9a79e43368f44c4c
