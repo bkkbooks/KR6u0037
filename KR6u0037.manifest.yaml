@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6u0037/v1
 canonical_location: https://kanripo.org/bkk/KR6u0037/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 法句經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0037_000.yaml, hash: 'sha256:24bbae4a31e624cf0b2d5bb87f51aef2c90b86ee8f4491efc1311199eb695bb4'}
-  - {seq: 1, filename: KR6u0037_001.yaml, hash: 'sha256:6aa3e948fa2e1266e5336dd62441f414b1d61cb80a5bf0961f6d9727971cb4b1'}
+  - {seq: 1, filename: KR6u0037_001.yaml, hash: 'sha256:1d2e767fa81fc049a2f7e0a68692a8bc6fd1d7ea4becc038975928defbc514af'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6u0037_000.markers.yaml, hash: 'sha256:8719f3cd5d72d856a811ea88514f9087a0c049d1e53e5db3c88b3883a645aff6'}
-  - {seq: 1, role: markers, filename: assets/KR6u0037_001.markers.yaml, hash: 'sha256:b3a242383e36f8ea953c08726b06a65ad330303c32d612f90274498193e684da'}
+  - {seq: 1, role: markers, filename: assets/KR6u0037_001.markers.yaml, hash: 'sha256:5164a11a41c5ce9603c12b5a3139901575aee024576ca85dd9f8e722b77c85f1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -180,4 +180,7 @@ table_of_contents:
   label: 14 護經如眼寧喪身命不急品
   type: mulu
   level: 1
-hash: sha256:49a408b2254c14770520bb1462cb71a41239366b527f17bb9a79e43368f44c4c
+hash: sha256:47001fa224af373e401d4e2426efc7bbcf6fa052e7fbce7e59b94cd5904c6972
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
